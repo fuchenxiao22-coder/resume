@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>GCS QUEST 漫剧作品｜傅晨晓</title><meta name="description" content="傅晨晓的 GCS QUEST 游戏内活动剧情作品集：分镜撰写与漫剧制作，收录 9 段竖屏漫剧，可逐段播放。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75,800;75,900&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700;900&display=swap">
+<style>
+:root{--paper:#f2f3f7;--panel:#e4e7f0;--ink:#151a31;--muted:#5b617a;--line:#cbd0de;--accent:#db2f76;--blue:#2e57e0;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--paper:#0e1224;--panel:#1a2039;--ink:#eceef6;--muted:#9da4bf;--line:#2b3253;--accent:#ff4e93;--blue:#7f9dff;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 "Noto Sans SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit}button{font:inherit;color:inherit}h1,h2,p{margin:0}img{max-width:100%}:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+.wrap{max-width:1200px;margin:auto;padding-inline:max(22px,env(safe-area-inset-left,0px)) max(22px,env(safe-area-inset-right,0px))}.mono,.k{font-family:"IBM Plex Mono",Consolas,monospace}.k{font-size:12px;letter-spacing:.1em;color:var(--accent)}
+nav{border-bottom:1px solid var(--line)}nav .wrap{display:flex;gap:20px;justify-content:space-between;align-items:center;min-height:64px}nav a{text-decoration:none;font-weight:700;font-size:14px}nav a:hover{color:var(--accent)}nav .mono{font-size:12px;color:var(--muted)}
+header{padding-block:40px 32px}header .wrap{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:end}h1{font-size:clamp(38px,5vw,66px);line-height:1.15;font-weight:900;letter-spacing:-.03em;margin-top:10px}header p{max-width:32em;font-size:15px;color:var(--muted)}.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.tags span{border:1px solid var(--line);border-radius:999px;font-size:12px;padding:4px 10px}
+.stage{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(26px,4vw,60px);align-items:start;padding-bottom:56px}.screen{background:#080c16;padding:14px;display:flex;justify-content:center;align-items:center;border-radius:14px}.screen video{display:block;max-width:100%;width:auto;height:min(73vh,750px);max-height:800px;aspect-ratio:6/13;background:#080c16;object-fit:contain;border-radius:5px}.player-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:12px}.player-head h2{font-size:20px;font-weight:700}.player-head .mono{font-size:13px;color:var(--muted)}
+.transport{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}.transport button,.file-link{border:1px solid var(--line);background:transparent;padding:7px 12px;font-size:13px;text-decoration:none;cursor:pointer}.transport button:hover,.file-link:hover{border-color:var(--ink);background:var(--panel)}.transport button:disabled{opacity:.35;cursor:default}.file-link{margin-left:auto}.status{font-size:13px;color:var(--muted);margin-top:8px;min-height:1.7em}
+.collection{border-top:2px solid var(--ink);padding-top:16px}.collection h2{font-size:22px;line-height:1.4}.collection>p{font-size:13px;color:var(--muted);margin:7px 0 22px}.clips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 12px}.clip{display:flex;flex-direction:column;gap:7px;min-width:0;border:0;padding:0;background:transparent;text-align:left;cursor:pointer}.thumb{position:relative;display:block;overflow:hidden;width:100%;border:2px solid transparent;background:var(--panel);aspect-ratio:4/5}.thumb img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 28%;transition:transform .2s}.clip:hover .thumb img{transform:scale(1.035)}.clip[aria-pressed="true"] .thumb{border-color:var(--accent)}.clip[aria-pressed="true"] .clip-name{color:var(--accent)}.time{position:absolute;right:6px;bottom:6px;background:#151a31e8;color:white;font:11px/1.4 "IBM Plex Mono",monospace;padding:3px 5px}.clip-name{font-family:"IBM Plex Mono","Microsoft YaHei",monospace;font-size:13px;font-weight:500}.credit{margin-top:26px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}.credit strong{display:block;color:var(--ink);font-weight:500;margin-bottom:4px}footer{border-top:1px solid var(--line);padding-block:20px;font-size:12px;color:var(--muted)}footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+@media(max-width:800px){header .wrap{grid-template-columns:1fr}header{padding-top:28px}.stage{grid-template-columns:minmax(0,1fr)}.player{max-width:460px;width:100%;margin-inline:auto}.screen video{height:min(68vh,720px)}.collection{max-width:580px;width:100%;margin-inline:auto}.clips{gap:18px 12px}.thumb{aspect-ratio:4/5}.collection>p{margin-bottom:18px}}
+@media(prefers-reduced-motion:reduce){.thumb img{transition:none}.clip:hover .thumb img{transform:none}}
+</style></head><body>
+<nav aria-label="作品导航"><div class="wrap"><a href="../../#writing">← 返回简历</a><span class="mono">CHENXIAO FU / QUEST</span></div></nav>
+<header><div class="wrap"><div><span class="k">GCS · IN-GAME NARRATIVE</span><h1>把活动剧情，<br>写成镜头。</h1></div><div><p>GCS 新活动剧情 QUEST 漫剧作品。负责分镜撰写与漫剧制作，用竖屏视频呈现游戏内的角色与故事。</p><div class="tags"><span>分镜撰写</span><span>漫剧制作</span><span>英文对白与字幕</span><span>9 段 · 约 11 分 14 秒</span></div></div></div></header>
+<main class="wrap"><div class="stage"><section class="player" aria-label="视频播放器"><div class="player-head"><h2 id="clip-title">M01 · 开场</h2><span class="mono" id="clip-count">01 / 09</span></div><div class="screen"><video id="quest-player" controls playsinline preload="none" poster="m01.jpg" src="m01.mp4" aria-label="QUEST M01 开场漫剧">你的浏览器暂不支持视频，请打开下方视频文件。</video></div><div class="transport"><button id="prev" type="button" disabled>← 上一段</button><button id="next" type="button">下一段 →</button><a id="file-link" class="file-link" href="m01.mp4" target="_blank" rel="noopener">打开视频 ↗</a></div><p class="status" id="status" role="status" aria-live="polite"></p></section>
+<section class="collection" aria-labelledby="collection-title"><h2 id="collection-title">QUEST · 作品片段</h2><p>按素材编号排列。选择封面播放，可在播放器中调节声音和全屏观看。</p><div class="clips"><button class="clip" type="button" data-clip="m01" aria-pressed="true" aria-label="播放 M01 · 开场，01:26"><span class="thumb"><img src="m01.jpg" alt="" width="480" height="1040" loading="lazy"><span class="time">01:26</span></span><span class="clip-name">M01 · 开场</span></button>
+<button class="clip" type="button" data-clip="m02b" aria-pressed="false" aria-label="播放 M02B，01:01"><span class="thumb"><img src="m02b.jpg" alt="" width="480" height="1040" loading="lazy"><span class="time">01:01</span></span><span class="clip-name">M02B</span></button>
+<button class="clip" type="button" data-clip="m03c" aria-pressed="false" aria-label="播放 M03C，01:10"><span class="thumb"><img src="m03c.jpg" alt="" width="480" height="1040" loading="lazy"><span class="time">01:10</span></span><span class="clip-name">M03C</span></button>
+<button class="clip" type="button" data-clip="m04b" aria-pressed="false" aria-label="播放 M04B，01:28"><span class="thumb"><img src="m04b.jpg" alt="" width="480" height="1040" loading="lazy"><span class="time">01:28</span></span><span class="clip-name">M04B</span></button>
+<button class="clip" type="button" data-clip="m05b" aria-pressed="false" aria-label="播放 M05B，01:12"><span class="thumb"><img src="m05b.jpg" alt="" width="480" height="1040" loading="lazy"><span class="time">01:12</span></span><span class="clip-name">M05B</span></button>
+<button class="clip" type="button" data-clip="m06c" aria-pressed="false" aria-label="播放 M06C，01:33"><span class="thumb"><img src="m06c.jpg" alt="" width="480" height="1040" loading="lazy"><span class="time">01:33</span></span><span class="clip-name">M06C</span></button>
+<button class="clip" type="button" data-clip="m07a" aria-pressed="false" aria-label="播放 M07A，01:06"><span class="thumb"><img src="m07a.jpg" alt="" width="480" height="1040" loading="lazy"><span class="time">01:06</span></span><span class="clip-name">M07A</span></button>
+<button class="clip" type="button" data-clip="m07i" aria-pressed="false" aria-label="播放 M07I，01:16"><span class="thumb"><img src="m07i.jpg" alt="" width="480" height="1040" loading="lazy"><span class="time">01:16</span></span><span class="clip-name">M07I</span></button>
+<button class="clip" type="button" data-clip="m07l" aria-pressed="false" aria-label="播放 M07L，01:03"><span class="thumb"><img src="m07l.jpg" alt="" width="480" height="1040" loading="lazy"><span class="time">01:03</span></span><span class="clip-name">M07L</span></button></div><div class="credit"><strong>傅晨晓 · 分镜撰写 / 漫剧制作</strong>作品展示包括开场及后续剧情片段，保留原素材编号。</div></section></div></main>
+<footer><div class="wrap"><span>© 2026 傅晨晓 / CHENXIAO FU</span><a href="../../#quest-work">返回 QUEST 项目介绍 ↑</a></div></footer>
+<script>
+(function(){
+  'use strict';
+  var clips=[{"id": "m01", "label": "M01 · 开场", "duration": "01:26", "seconds": 85.88}, {"id": "m02b", "label": "M02B", "duration": "01:01", "seconds": 61.2}, {"id": "m03c", "label": "M03C", "duration": "01:10", "seconds": 69.92}, {"id": "m04b", "label": "M04B", "duration": "01:28", "seconds": 87.56}, {"id": "m05b", "label": "M05B", "duration": "01:12", "seconds": 71.84}, {"id": "m06c", "label": "M06C", "duration": "01:33", "seconds": 92.56}, {"id": "m07a", "label": "M07A", "duration": "01:06", "seconds": 66.4}, {"id": "m07i", "label": "M07I", "duration": "01:16", "seconds": 75.88}, {"id": "m07l", "label": "M07L", "duration": "01:03", "seconds": 63.180998}];
+  var video=document.getElementById('quest-player');
+  var title=document.getElementById('clip-title');
+  var count=document.getElementById('clip-count');
+  var status=document.getElementById('status');
+  var prev=document.getElementById('prev');
+  var next=document.getElementById('next');
+  var file=document.getElementById('file-link');
+  var buttons=Array.from(document.querySelectorAll('[data-clip]'));
+  var selected=0;
+  function selectClip(index,play,updateHash){
+    if(index<0||index>=clips.length)return;
+    var c=clips[index];
+    video.pause();
+    selected=index;
+    video.poster=c.id+'.jpg';
+    video.src=c.id+'.mp4';
+    video.setAttribute('aria-label','QUEST '+c.label+' 漫剧');
+    title.textContent=c.label;
+    count.textContent=String(index+1).padStart(2,'0')+' / 09';
+    file.href=c.id+'.mp4';
+    prev.disabled=index===0;
+    next.disabled=index===clips.length-1;
+    buttons.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.clip===c.id));});
+    status.textContent='';
+    if(updateHash)history.replaceState(null,'','#'+c.id);
+    if(play){video.load();var pending=video.play();if(pending)pending.catch(function(){status.textContent='已选择 '+c.label+'，点击播放器继续播放。';});}
+  }
+  buttons.forEach(function(b){b.addEventListener('click',function(){selectClip(clips.findIndex(function(c){return c.id===b.dataset.clip;}),true,true);});});
+  prev.addEventListener('click',function(){selectClip(selected-1,true,true);});
+  next.addEventListener('click',function(){selectClip(selected+1,true,true);});
+  video.addEventListener('error',function(){status.textContent='视频暂时无法加载，可点击“打开视频”重试。';});
+  function restoreHash(){var i=clips.findIndex(function(c){return c.id===location.hash.slice(1).toLowerCase();});selectClip(i<0?0:i,false,false);}
+  window.addEventListener('hashchange',restoreHash);
+  restoreHash();
+})();
+</script></body></html>
